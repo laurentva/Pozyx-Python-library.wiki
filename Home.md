@@ -15,11 +15,10 @@ Ta-da! PyPozyx is now installed.
  
 ### Is it really?
 Yes! It definitely should be. Not convinced? If you followed all the steps correctly, and know which port your Pozyx is on, the following code should work:
-``
-from pypozyx import *
-port = 'COMX' # on UNIX systems this will be '/dev/ttyACMX'
-p = PozyxSerial(port)
-``
+
+    from pypozyx import *
+    port = 'COMX' # on UNIX systems this will be '/dev/ttyACMX'
+    p = PozyxSerial(port)
 If your port is correct and the serial connection to the Pozyx isn't used by other software, this will run without any errors.
 
 #### But! How do I know what port my Pozyx is on?
